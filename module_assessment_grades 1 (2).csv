@@ -1,5 +1,4 @@
-Student No,Name,Surname,Module,Quiz(10%),Project(20%),Final Exam(50%),Practical(20%),Overall Grade
-Eduv20214,Donald,Smith,Java Programming,75,50,88,65,69.5
-Eduv20251,Ingrid,Williams,Database Systems,52,68,38,95,58.6
-Eduv12925,Lucy,Madumo,C++ Programming,65,85,78,85,79.7
-Eduv12256,Dora,Joshua,Networks,90,95,48,95,89.8
+Student ID,First Name,Last Name,Module Name,Quiz,Project,Final Exam,Practical,Overall Grade
+Eduv9118899,Michael,Jackson,Database Systems,60.0,60.0,60.0,50.0,58.0
+Eduv9118899,Michael,Jackson,Database Systems,60.0,60.0,60.0,50.0,58.0
+Eduv952233,Penny,Ngcobo,C++ Programming,50.0,66.0,22.0,50.0,39.2
